@@ -1,0 +1,155 @@
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    /* HERO SECTION */
+    .hero {
+        
+        height: 400px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        text-align: center;
+        position: relative;
+    }
+
+    .hero::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0,0,0,0.6);
+    }
+
+    .hero-content {
+        position: relative;
+        z-index: 1;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+        margin-bottom: 10px;
+    }
+
+    .btn {
+        padding: 10px 20px;
+        background: green;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+    }
+
+    /* ABOUT */
+    .about {
+        text-align: center;
+        padding: 40px;
+    }
+
+    .about p {
+        max-width: 800px;
+        margin: auto;
+        color: #555;
+        line-height: 1.6;
+    }
+
+    /* CARS GRID */
+    .cars-container {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+        gap: 15px;
+        padding: 20px;
+    }
+
+    .car-card {
+        background: white;
+        border-radius: 10px;
+        padding: 10px;
+        text-align: center;
+        box-shadow: 0 0 8px rgba(0,0,0,0.1);
+        transition: 0.3s;
+    }
+
+    .car-card:hover {
+        transform: scale(1.03);
+    }
+
+    .car-card img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 8px;
+    }
+
+    .price {
+        color: green;
+        font-weight: bold;
+    }
+
+    h2 {
+        text-align: center;
+        margin-top: 30px;
+    }
+</style>
+
+
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<!-- HERO -->
+<div class="hero">
+    <div class="hero-content">
+        <h1>Find Your Dream Car 🚗</h1>
+        <p>Best cars at affordable prices</p>
+        <a href="/cars/" class="btn">View Cars</a>
+    </div>
+</div>
+
+<!-- ABOUT -->
+<div class="about">
+    <h2>About Our Car Dealership</h2>
+    <p>
+        We sell high quality used and new cars.  
+        We offer Toyota, BMW, Mercedes, Nissan and many more.  
+        Our mission is to give you the best deals and reliable vehicles.
+    </p>
+</div>
+
+<!-- FEATURED CARS -->
+<h2>Featured Cars</h2>
+
+<div class="cars-container">
+
+    <div class="car-card">
+        <img src="{% static '/images/Peugeot 3008.jpg' %}" alt="Toyota">
+        <p>Toyota Corolla</p>
+        <p class="price">$8,000</p>
+    </div>
+
+    <div class="car-card">
+        <img src="{% static 'images/BMW X5.jpg' %}" alt="BMW"width="150"height="150">
+        <p>BMW X5</p>
+        <p class="price">$25,000</p>
+    </div>
+
+    <div class="car-card">
+        <img src="{% static 'images/Mercedes C-Class.jpg' %}">
+        <p>Mercedes C-Class</p>
+        <p class="price">$22,000</p>
+    </div>
+
+    <div class="car-card">
+        <img src="{% static 'images/Nissan X-Trail.jpg' %}" alt="Nissan">
+        <p>Nissan X-Trail</p>
+        <p class="price">$12,000</p>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,90 @@
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        text-align: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container {
+        max-width: 500px;
+        margin: 50px auto;
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    h1 {
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #555;
+    }
+
+    .contact-info p {
+        margin: 10px 0;
+    }
+
+    a {
+        text-decoration: none;
+        color: #1877f2;
+    }
+
+    .social-links a {
+        display: inline-block;
+        margin: 10px;
+        padding: 10px 15px;
+        border-radius: 5px;
+        color: white;
+    }
+
+    .facebook { background: #1877f2; }
+    .instagram { background: #e4405f; }
+    .youtube { background: #ff0000; }
+
+    .social-links a:hover {
+        opacity: 0.8;
+    }
+</style>
+```
+{% extends 'base.html' %}
+{% block content %}
+<div class="container">
+    <h1>Contact Us</h1>
+    <p>Reach out to us for car inquiries 🚗</p>
+
+```
+<div class="contact-info">
+    <p><strong>Phone:</strong> 
+        <a href="tel:+254700000000">+254 700 000000</a>
+    </p>
+
+    <p><strong>Email:</strong> 
+        <a href="mailto:info@carsite.com">info@carsite.com</a>
+    </p>
+
+    <p><strong>Location:</strong> 
+        <a href="https://maps.google.com/?q=Nairobi,Kenya" target="_blank">
+            Nairobi, Kenya
+        </a>
+    </p>
+</div>
+
+<h3>Follow Us</h3>
+<div class="social-links">
+    <a href="#" class="facebook">Facebook</a>
+    <a href="#" class="instagram">Instagram</a>
+    <a href="#" class="youtube">YouTube</a>
+</div>
+```
+
+</div>
+
+
+{% endblock %}
+
+
